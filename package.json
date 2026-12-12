@@ -1,0 +1,31 @@
+{
+  "name": "gateway-v2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI API Gateway v2 \u2014 multi-provider, local SQLite (node:sqlite), Express 5, no Supabase",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch tests/",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "ioredis": "^5.8.2",
+    "pg": "^8.23.1",
+    "undici": "^8.12.4"
+  },
+  "keywords": [
+    "gateway",
+    "openai-compatible",
+    "sqlite",
+    "tdd"
+  ],
+  "license": "UNLICENSED"
+}

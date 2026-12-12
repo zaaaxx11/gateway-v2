@@ -1,0 +1,33 @@
+{
+  "comment": "Copy to providers.json and fill in your own upstream credentials. Schema: [{name, base_url, api_key, priority, models:[{id, price_in, price_out}], enabled}]",
+  "providers": [
+    {
+      "name": "provider-a",
+      "base_url": "https://provider-a.example/v1",
+      "api_key": "REDACTED_KEY",
+      "priority": 10,
+      "enabled": true,
+      "models": [
+        {
+          "id": "model-a-1",
+          "price_in": 0.0,
+          "price_out": 0.0
+        }
+      ]
+    },
+    {
+      "name": "provider-b",
+      "base_url": "https://provider-b.example/v1",
+      "api_key": "REDACTED_KEY",
+      "priority": 20,
+      "enabled": true,
+      "models": [
+        {
+          "id": "model-b-1",
+          "price_in": 0.0,
+          "price_out": 0.0
+        }
+      ]
+    }
+  ]
+}
